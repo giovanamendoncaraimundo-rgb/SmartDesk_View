@@ -34,7 +34,7 @@ Você precisará de um servidor web local (como XAMPP, WAMP ou Laragon) que supo
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/helpdash.git](https://github.com/seu-usuario/helpdash.git)
+   git clone [https://github.com/giovanamendoncaraimundo-rgb/SmartDesk_View](https://github.com/giovanamendoncaraimundo-rgb/SmartDesk_View)
 
 2. **Configure o Banco de Dados:**
 Abra o phpMyAdmin (ou seu gerenciador de banco de dados preferido). Execute o script SQL fornecido no arquivo helpdesk_2611.sql. Ele criará o banco de dados helpdesk, as tabelas e inserirá dados de teste.
